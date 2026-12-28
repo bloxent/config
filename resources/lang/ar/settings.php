@@ -1,6 +1,6 @@
 <?php
 
-// The settings on the page Byteprint: ext-config::settings.<key>.label and .help.
+// The settings on the page Bloxent: ext-config::settings.<key>.label and .help.
 return [
     'keep' => [
         'label' => 'النسخ المحفوظة',

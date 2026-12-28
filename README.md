@@ -2,7 +2,7 @@
 
 The settings files of a game server as clear forms instead of text files.
 
-Made by [Zrzur](https://zrzur.com), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+Made by [Zrzur](https://zrzur.com), part of [Bloxent](https://github.com/bloxent): extensions and a new look for Pterodactyl v2.
 
 ![The Config page of a Minecraft server: the settings files and the form](art/page.webp)
 
@@ -114,19 +114,19 @@ written in a way we cannot change safely, is shown and only the text editor chan
 
 You need Pterodactyl v2.
 
-**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/config/releases/latest). In the admin area open **Extensions**, press **Install**,
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/bloxent/config/releases/latest). In the admin area open **Extensions**, press **Install**,
 choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
 
-**With one press.** Our free page [Byteprint](https://github.com/byteprinthq/byteprint#install) in the admin area lists all our extensions, installs and updates them, and goes back when
+**With one press.** Our page [Bloxent](https://github.com/bloxent/bloxent#install) in the admin area lists all our extensions, installs and updates them, and goes back when
 you do not like a version. You bring it into the panel once.
 
-**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+**With one line.** [blx](https://github.com/bloxent/bloxent) is our tool for the machine the panel runs on. It installs, updates and takes back:
 
-    byp install https://github.com/byteprinthq/config
+    blx install https://github.com/bloxent/config
 
 ## With Plans
 
-With the extension [Plans](https://github.com/byteprinthq/plans) the owner of the panel decides per game and egg where this page is open. There are no further limits: which settings stay locked is set under Admin, Config, as before.
+With the extension [Plans](https://github.com/bloxent/plans) the owner of the panel decides per game and egg where this page is open. There are no further limits: which settings stay locked is set under Admin, Config, as before.
 
 ## Settings
 
@@ -226,17 +226,17 @@ A key is the way to the value: `max-players`, `[Section]Key` for `ini`, `chunks.
 ## Remove it
 
     docker compose exec panel php artisan config:forget
-    byp remove config
+    blx remove config
 
-The earlier versions and your own descriptions go with the extension (`byp remove config` alone takes them too). The files of your servers stay as they are.
+The earlier versions and your own descriptions go with the extension (`blx remove config` alone takes them too). The files of your servers stay as they are.
 
 ## Build it yourself
 
-    byp dev
+    blx dev
 
 ## Made by Zrzur
 
-This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+This is part of [Bloxent](https://github.com/bloxent), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
 Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
@@ -250,3 +250,5 @@ Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zr
 - Parts that came from others keep their own licence. They are named in the file.
 
 The source is open to read; it is not "open source" in the sense of the Open Source Initiative, because of the third point.
+
+The line "Bloxent by Zrzur" has to stay visible. Where it is removed or hidden, the extensions of Bloxent stop until it is back. The panel, its servers and its files are not touched, and nothing is sent to us. Other changes to the code are allowed as the license says.
